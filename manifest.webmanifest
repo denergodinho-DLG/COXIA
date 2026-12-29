@@ -8,6 +8,13 @@
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
+ "launch_handler": {
+  "client_mode": [
+   "navigate-existing",
+   "auto"
+  ]
+ },
+ "handle_links": "preferred",
  "background_color": "#1f1c18",
  "theme_color": "#1f1c18",
  "icons": [
